@@ -1,7 +1,5 @@
-.cuerpo{
-    background-color: rgb(0, 0, 0);
-}
-.texto{
-    color: white;
+.titulo{
     text-align: center;
+    font-family: cursive;
+    color: rgb(2, 2, 2);
 }
