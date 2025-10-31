@@ -1,5 +1,9 @@
 .titulo{
     text-align: center;
-    font-family: cursive;
-    color: rgb(2, 2, 2);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.contenido{
+    text-align: center;
+    font-size: medium;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
