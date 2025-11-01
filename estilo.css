@@ -20,3 +20,9 @@
     text-align: right;
     font-size: medium;
 }
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 40px;
+}
